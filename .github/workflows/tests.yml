@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v10.0.1
       - run: uv lock --locked
 
   tests:
@@ -21,7 +21,7 @@ jobs:
     needs: [lock_file]
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v10.0.1
 
       - name: Run Unit Tests
         run: uv run pytest -v --durations=0 --cov --cov-report=xml
