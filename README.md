@@ -1,3 +1,5 @@
+Archived as of 2026-12-13, consolidated into [tibtiq/.github](https://github.com/tibtiq/.github/tree/main/.github/workflows).
+
 # Overview
 
 This repo contains my configs to python linters.
